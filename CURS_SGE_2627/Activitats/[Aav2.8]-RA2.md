@@ -88,7 +88,7 @@ Documenteu **una incidència real** que us hagi sortit en qualsevol de les activ
   1. Tenir engegada la instal·lació antiga (`odoo_prova`) amb el port `8069:8069`.
   2. Crear la carpeta nova `odoo_prova1` amb un `docker-compose.yml` fa servir `8069:8069`.
   3. Executar `docker compose up -d`.
-- **Missatge d'error / log:** [COPIA aquí l'error real, per exemple: `Bind for 0.0.0.0:8069 failed: port is already allocated`]
+- **Missatge d'error / log:** `Bind for 0.0.0.0:8069 failed: port is already allocated`
 - **Causa detectada:** El port 8069 de l'equip ja estava ocupat pel contenidor.
 - **Solució aplicada:** Es va canviar el port de la instal·lació nova a `"8070:8069"` al `docker-compose.yml` i s'hi va accedir per `http://localhost:8070`.
 
